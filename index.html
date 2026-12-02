@@ -3,126 +3,273 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio Staff | Jaime</title>
+    <title>Jaime | Portafolio Staff</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <header class="card header-card">
-            <div class="badge">🛡️ PORTAFOLIO STAFF CON EXPERIENCIA</div>
-            <h1>Jaime</h1>
-            <p class="subtitle">Staff Manager & Administrador de Comunidades</p>
-            <div class="info-grid">
-                <div class="info-item"><strong>🎂 Edad:</strong> 15 años</div>
-                <div class="info-item"><strong>🌍 Zona Horaria:</strong> España (GMT +2)</div>
-                <div class="info-item discord-box" onclick="copiarDiscord()" title="Haz clic para copiar">
-                    <strong>💬 Discord:</strong> <span id="discord-user">jaimecitoprooo_43400</span> 📋
+    <div class="bg-grid"></div>
+
+    <!-- Barra de navegación superior -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="#" class="brand">
+                <span class="brand-logo">J</span>
+                <span class="brand-name">Jaime</span>
+                <span class="brand-sep">/</span>
+                <span class="brand-handle">jaimecitoprooo_43400</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#experiencia">Experiencia</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#metodo">Método</a>
+                <a href="#objetivos">Objetivos</a>
+                <button type="button" class="nav-cta" onclick="copiarDiscord()">Hablemos →</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero + Ficha de Staff -->
+        <section class="hero-grid" id="sobre-mi">
+            <div class="hero-main">
+                <div class="kicker">
+                    <span class="status-dot"></span>
+                    <span>JAIME · STAFF MANAGER · COMUNIDADES MC &amp; DISCORD</span>
+                </div>
+
+                <h1 class="hero-title">
+                    El staff no se improvisa.<br>
+                    <em>Se organiza.</em>
+                </h1>
+
+                <p class="hero-desc">
+                    Soy Jaime, organizado y responsable en la gestión de comunidades de Minecraft y Discord. Trabajo en equipo, resuelvo problemas de forma imparcial y ayudo a mantener un ambiente agradable y claro para jugadores, staff y miembros del servidor.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#experiencia" class="btn-primary">Ver experiencia →</a>
+                    <button type="button" class="btn-secondary" onclick="copiarDiscord()">
+                        Copiar Discord <span id="copy-feedback"></span>
+                    </button>
+                </div>
+
+                <div class="trayectoria-bar">
+                    <span class="trayectoria-label">TRAYECTORIA</span>
+                    <div class="trayectoria-list">
+                        <span>SoySatuxCommunity</span>
+                        <span>·</span>
+                        <span>AtlantisMC</span>
+                        <span>·</span>
+                        <span>TheronMC</span>
+                        <span>·</span>
+                        <span>Servidor ABC</span>
+                        <span>·</span>
+                        <span>MineNight</span>
+                    </div>
                 </div>
             </div>
-        </header>
 
-        <section class="card">
-            <h2>👤 Sobre mí</h2>
-            <p>Soy una persona organizada, responsable y con experiencia en la gestión de comunidades de Minecraft y Discord. Me gusta trabajar en equipo, resolver problemas de forma imparcial y ayudar a mantener un ambiente agradable para jugadores y miembros del servidor.</p>
-            <p class="highlight">Mi objetivo es contribuir al crecimiento de la comunidad mediante una administración eficiente y una buena coordinación del staff.</p>
+            <!-- Tarjeta lateral tipo Ficha de Staff -->
+            <aside class="staff-card">
+                <div class="card-top-bar"></div>
+                <div class="staff-card-header">
+                    <span class="mono-label">FICHA DE STAFF</span>
+                    <span class="mono-label">2026</span>
+                </div>
+
+                <div class="profile-row">
+                    <div class="profile-avatar">J</div>
+                    <div>
+                        <div class="profile-name">Jaime</div>
+                        <div class="profile-discord" id="discord-user">jaimecitoprooo_43400</div>
+                    </div>
+                </div>
+
+                <div class="card-divider"></div>
+
+                <div class="card-meta-block">
+                    <span class="mono-label">ACTUALMENTE</span>
+                    <div class="meta-main-row">
+                        <strong>SoySatuxCommunity</strong>
+                        <span class="mono-accent">JRADMIN / MANAGER</span>
+                    </div>
+                </div>
+
+                <div class="card-divider"></div>
+
+                <div class="card-meta-block">
+                    <span class="mono-label">DATOS GENERALES</span>
+                    <ul class="meta-list">
+                        <li><span>Edad</span><strong>15 años</strong></li>
+                        <li><span>Zona horaria</span><strong>España (GMT +2)</strong></li>
+                        <li><span>Objetivo</span><strong>Staff Manager</strong></li>
+                    </ul>
+                </div>
+
+                <div class="card-divider"></div>
+
+                <p class="card-quote">
+                    "Contribuir al crecimiento de la comunidad mediante una administración eficiente y una buena coordinación del staff."
+                </p>
+            </aside>
         </section>
 
-        <section class="card">
-            <h2>💼 Experiencia en Staff</h2>
-
-            <div class="exp-item active-role">
-                <div class="exp-header">
-                    <h3>🛡️ Manager (JrAdmin) | SoySatuxCommunity</h3>
-                    <span class="tag tag-active">Actualidad</span>
-                </div>
-                <p>Actualmente desempeño el cargo de JrAdmin, colaborando en la supervisión del equipo de moderación, la atención a usuarios y la gestión de incidencias dentro de la comunidad. También participo en la mejora de procesos internos y en el mantenimiento de un ambiente respetuoso y organizado para todos los miembros.</p>
+        <!-- Experiencia en Staff -->
+        <section class="section-block" id="experiencia">
+            <div class="section-head">
+                <span class="mono-label">TRAYECTORIA &amp; RANGOS</span>
+                <h2>Experiencia en Staff</h2>
             </div>
 
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>👑 Owner | AtlantisMC</h3>
-                    <span class="tag">Finalizado</span>
-                </div>
-                <p>Tuve la oportunidad de ser Owner de AtlantisMC, participando en la gestión general del servidor, la coordinación del equipo de staff y la toma de decisiones relacionadas con la comunidad. Mi etapa en el proyecto finalizó debido al cierre definitivo del servidor. Esta experiencia me permitió desarrollar habilidades de liderazgo, organización y resolución de problemas.</p>
-            </div>
+            <div class="exp-list">
+                <article class="exp-card is-current">
+                    <div class="exp-top">
+                        <div>
+                            <h3>Manager (JrAdmin) · SoySatuxCommunity</h3>
+                        </div>
+                        <span class="badge badge-current">Actualidad</span>
+                    </div>
+                    <p>
+                        Actualmente desempeño el cargo de JrAdmin, colaborando en la supervisión del equipo de moderación, la atención a usuarios y la gestión de incidencias dentro de la comunidad. También participo en la mejora de procesos internos y en el mantenimiento de un ambiente respetuoso y organizado para todos los miembros.
+                    </p>
+                </article>
 
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>⚔️ SrAdmin | TheronMC</h3>
-                    <span class="tag">Finalizado</span>
-                </div>
-                <p>Formé parte del equipo administrativo de TheronMC, donde me encargaba de la moderación avanzada, la gestión de reportes y el apoyo en la organización del servidor. Mi etapa en este proyecto concluyó debido al cierre del servidor, llevándome una valiosa experiencia en trabajo en equipo y gestión comunitaria.</p>
-            </div>
+                <article class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <h3>Owner · AtlantisMC</h3>
+                        </div>
+                        <span class="badge">Finalizado</span>
+                    </div>
+                    <p>
+                        Tuve la oportunidad de ser Owner de AtlantisMC, participando en la gestión general del servidor, la coordinación del equipo de staff y la toma de decisiones relacionadas con la comunidad. Mi etapa en el proyecto finalizó debido al cierre definitivo del servidor. Esta experiencia me permitió desarrollar habilidades de liderazgo, organización y resolución de problemas.
+                    </p>
+                </article>
 
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>🛡️ Moderador Senior | Servidor ABC</h3>
-                    <span class="tag">2023 - 2024</span>
-                </div>
-                <ul>
-                    <li>Atención a tickets.</li>
-                    <li>Moderación del chat y Discord.</li>
-                    <li>Gestión de eventos comunitarios.</li>
-                    <li>Aplicación de normas.</li>
+                <article class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <h3>SrAdmin · TheronMC</h3>
+                        </div>
+                        <span class="badge">Finalizado</span>
+                    </div>
+                    <p>
+                        Formé parte del equipo administrativo de TheronMC, donde me encargaba de la moderación avanzada, la gestión de reportes y el apoyo en la organización del servidor. Mi etapa en este proyecto concluyó debido al cierre del servidor, llevándome una valiosa experiencia en trabajo en equipo y gestión comunitaria.
+                    </p>
+                </article>
+
+                <article class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <h3>Moderador Senior · Servidor ABC</h3>
+                        </div>
+                        <span class="badge">2023 - 2024</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Atención a tickets.</li>
+                        <li>Moderación del chat y Discord.</li>
+                        <li>Gestión de eventos comunitarios.</li>
+                        <li>Aplicación de normas.</li>
+                    </ul>
+                </article>
+
+                <article class="exp-card">
+                    <div class="exp-top">
+                        <div>
+                            <h3>Moderador · MineNight</h3>
+                        </div>
+                        <span class="badge">Finalizado</span>
+                    </div>
+                    <p>
+                        Fui Moderador de MineNight, encargándome de mantener el orden dentro de la comunidad, atender reportes y ayudar a los jugadores cuando era necesario. Mi cargo finalizó por inactividad debido a que tuve que priorizar mis estudios durante ese periodo. Aun así, fue una experiencia que fortaleció mis habilidades de moderación y comunicación con los usuarios.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Habilidades y Objetivos -->
+        <section class="two-col-section" id="habilidades">
+            <div class="panel-box">
+                <span class="mono-label">CAPACIDADES</span>
+                <h2>Habilidades</h2>
+                <ul class="clean-list">
+                    <li>Gestión de equipos</li>
+                    <li>Resolución de conflictos</li>
+                    <li>Organización de personal</li>
+                    <li>Manejo de Discord</li>
+                    <li>Configuración básica de bots</li>
+                    <li>Elaboración de normas y protocolos</li>
+                    <li>Comunicación con la comunidad</li>
                 </ul>
             </div>
 
-            <div class="exp-item">
-                <div class="exp-header">
-                    <h3>🔨 Moderador | MineNight</h3>
-                    <span class="tag">Finalizado</span>
-                </div>
-                <p>Fui Moderador de MineNight, encargándome de mantener el orden dentro de la comunidad, atender reportes y ayudar a los jugadores cuando era necesario. Mi cargo finalizó por inactividad debido a que tuve que priorizar mis estudios durante ese periodo. Aun así, fue una experiencia que fortaleció mis habilidades de moderación y comunicación con los usuarios.</p>
-            </div>
-        </section>
-
-        <div class="two-columns">
-            <section class="card">
-                <h2>🛠️ Habilidades</h2>
-                <ul class="check-list">
-                    <li>✅ Gestión de equipos</li>
-                    <li>✅ Resolución de conflictos</li>
-                    <li>✅ Organización de personal</li>
-                    <li>✅ Manejo de Discord</li>
-                    <li>✅ Configuración básica de bots</li>
-                    <li>✅ Elaboración de normas y protocolos</li>
-                    <li>✅ Comunicación con la comunidad</li>
-                </ul>
-            </section>
-
-            <section class="card">
-                <h2>🎯 Objetivos como Staff Manager</h2>
-                <ul class="bullet-list">
+            <div class="panel-box" id="objetivos">
+                <span class="mono-label">VISIÓN</span>
+                <h2>Objetivos como Staff Manager</h2>
+                <ul class="clean-list">
                     <li>Mantener un equipo activo y profesional.</li>
                     <li>Mejorar la coordinación entre rangos.</li>
                     <li>Ayudar al crecimiento de la comunidad.</li>
                     <li>Crear un ambiente justo y agradable para todos.</li>
                 </ul>
-            </section>
-        </div>
-
-        <section class="card">
-            <h2>📊 Mi método de trabajo</h2>
-            <div class="steps">
-                <div class="step"><span>1</span> Escuchar todas las partes involucradas.</div>
-                <div class="step"><span>2</span> Revisar pruebas y contexto.</div>
-                <div class="step"><span>3</span> Aplicar las normas de forma imparcial.</div>
-                <div class="step"><span>4</span> Documentar decisiones importantes.</div>
-                <div class="step"><span>5</span> Mantener una comunicación clara con el equipo.</div>
             </div>
         </section>
 
-        <footer>
-            <p>Portafolio de Staff — Jaime | Contacto: jaimecitoprooo_43400</p>
-        </footer>
-    </div>
+        <!-- Método de trabajo -->
+        <section class="section-block" id="metodo">
+            <div class="section-head">
+                <span class="mono-label">PROCEDIMIENTO</span>
+                <h2>Mi método de trabajo</h2>
+            </div>
+
+            <div class="method-grid">
+                <div class="method-item">
+                    <span class="method-num">01</span>
+                    <p>Escuchar todas las partes involucradas.</p>
+                </div>
+                <div class="method-item">
+                    <span class="method-num">02</span>
+                    <p>Revisar pruebas y contexto.</p>
+                </div>
+                <div class="method-item">
+                    <span class="method-num">03</span>
+                    <p>Aplicar las normas de forma imparcial.</p>
+                </div>
+                <div class="method-item">
+                    <span class="method-num">04</span>
+                    <p>Documentar decisiones importantes.</p>
+                </div>
+                <div class="method-item">
+                    <span class="method-num">05</span>
+                    <p>Mantener una comunicación clara con el equipo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span>Jaime · Portafolio Staff</span>
+            <span>Discord: jaimecitoprooo_43400 · España (GMT +2)</span>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">Discord copiado: jaimecitoprooo_43400</div>
 
     <script>
         function copiarDiscord() {
             const user = document.getElementById("discord-user").innerText;
-            navigator.clipboard.writeText(user);
-            alert("Usuario de Discord copiado: " + user);
+            navigator.clipboard.writeText(user).catch(() => {});
+            const toast = document.getElementById("toast");
+            toast.classList.add("show");
+            setTimeout(() => {
+                toast.classList.remove("show");
+            }, 2200);
         }
     </script>
 </body>
